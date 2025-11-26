@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DevOps Portfolio | Projects</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">DevOps<span>Portfolio</span></div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </nav>
+</header>
+
+<main class="page-container">
+  <h1>Projects</h1>
+  <div class="project-grid">
+    <article class="project-card">
+      <h3>Jenkins CI/CD for Static Website</h3>
+      <p>Automated build and deployment of this portfolio website using Jenkins pipeline.</p>
+      <ul>
+        <li>GitHub for source code</li>
+        <li>Jenkins pipeline with stages: Checkout, Build, Deploy</li>
+        <li>Deployed to Apache / Nginx</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <h3>Dockerized Node.js App</h3>
+      <p>Containerized a Node.js application and deployed to Kubernetes cluster.</p>
+      <ul>
+        <li>Created Dockerfile and Kubernetes manifests</li>
+        <li>Rolling updates via CI/CD</li>
+        <li>Application monitoring and logging</li>
+      </ul>
+    </article>
+
+    <article class="project-card">
+      <h3>Automated Database Backup</h3>
+      <p>Cron + shell scripts to backup MySQL database to remote storage.</p>
+      <ul>
+        <li>Shell scripts triggered by Jenkins</li>
+        <li>Backup logs and email notifications</li>
+      </ul>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2025 DevOps Portfolio. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DevOps Portfolio | Contact</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header class="navbar">
+  <div class="logo">DevOps<span>Portfolio</span></div>
+  <nav>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </nav>
+</header>
+
+<main class="page-container">
+  <h1>Contact Me</h1>
+  <p>Use this form to send me a message (front-end only demo).</p>
+
+  <form class="contact-form" id="contactForm">
+    <label>
+      Name
+      <input type="text" id="name" placeholder="Your name" required />
+    </label>
+
+    <label>
+      Email
+      <input type="email" id="email" placeholder="you@example.com" required />
+    </label>
+
+    <label>
+      Message
+      <textarea id="message" rows="5" placeholder="Your message" required></textarea>
+    </label>
+
+    <button type="submit" class="btn">Send Message</button>
+    <p id="formStatus" class="form-status"></p>
+  </form>
+</main>
+
+<footer>
+  <p>&copy; 2025 DevOps Portfolio. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
+
